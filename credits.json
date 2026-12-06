@@ -1,0 +1,183 @@
+[
+  {
+    "id": "herringbone_parquet",
+    "name": "Herringbone Parquet",
+    "type": "texture",
+    "authors": [
+      "Jenelle van Heerden",
+      "Sergej Majboroda"
+    ],
+    "url": "https://polyhaven.com/a/herringbone_parquet"
+  },
+  {
+    "id": "painted_plaster_wall",
+    "name": "Painted Plaster Wall",
+    "type": "texture",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "url": "https://polyhaven.com/a/painted_plaster_wall"
+  },
+  {
+    "id": "brown_photostudio_02",
+    "name": "Brown Photostudio 02",
+    "type": "hdri",
+    "authors": [
+      "Sergej Majboroda"
+    ],
+    "url": "https://polyhaven.com/a/brown_photostudio_02"
+  },
+  {
+    "id": "round_wooden_table_01",
+    "name": "Round Wooden Table 01",
+    "type": "model",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "url": "https://polyhaven.com/a/round_wooden_table_01"
+  },
+  {
+    "id": "dining_chair_02",
+    "name": "Dining Chair 02",
+    "type": "model",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "url": "https://polyhaven.com/a/dining_chair_02"
+  },
+  {
+    "id": "sofa_03",
+    "name": "Sofa 03",
+    "type": "model",
+    "authors": [
+      "Fran Calvente"
+    ],
+    "url": "https://polyhaven.com/a/sofa_03"
+  },
+  {
+    "id": "modern_coffee_table_01",
+    "name": "Modern Coffee Table 01",
+    "type": "model",
+    "authors": [
+      "Amin"
+    ],
+    "url": "https://polyhaven.com/a/modern_coffee_table_01"
+  },
+  {
+    "id": "modern_ceiling_lamp_01",
+    "name": "Modern Ceiling Lamp 01",
+    "type": "model",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "url": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+  },
+  {
+    "id": "potted_plant_01",
+    "name": "Potted Plant 01",
+    "type": "model",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/potted_plant_01"
+  },
+  {
+    "id": "potted_plant_04",
+    "name": "Potted Plant 04",
+    "type": "model",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "url": "https://polyhaven.com/a/potted_plant_04"
+  },
+  {
+    "id": "hanging_picture_frame_01",
+    "name": "Hanging Picture Frame 01",
+    "type": "model",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "url": "https://polyhaven.com/a/hanging_picture_frame_01"
+  },
+  {
+    "id": "ceramic_vase_01",
+    "name": "Ceramic Vase 01",
+    "type": "model",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "url": "https://polyhaven.com/a/ceramic_vase_01"
+  },
+  {
+    "id": "brass_candleholders",
+    "name": "Brass Candleholders",
+    "type": "model",
+    "authors": [
+      "Tina"
+    ],
+    "url": "https://polyhaven.com/a/brass_candleholders"
+  },
+  {
+    "id": "ornate_mirror_01",
+    "name": "Ornate Mirror 01",
+    "type": "model",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "url": "https://polyhaven.com/a/ornate_mirror_01"
+  },
+  {
+    "id": "side_table_01",
+    "name": "Side Table 01",
+    "type": "model",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "url": "https://polyhaven.com/a/side_table_01"
+  },
+  {
+    "id": "throw_pillows_01",
+    "name": "Throw Pillows 01",
+    "type": "model",
+    "authors": [
+      "Serhii Khromov"
+    ],
+    "url": "https://polyhaven.com/a/throw_pillows_01"
+  },
+  {
+    "id": "mid_century_lounge_chair",
+    "name": "Mid Century Lounge Chair",
+    "type": "model",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "url": "https://polyhaven.com/a/mid_century_lounge_chair"
+  },
+  {
+    "id": "vintage_cabinet_01",
+    "name": "Vintage Cabinet 01",
+    "type": "model",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/vintage_cabinet_01"
+  },
+  {
+    "id": "potted_plant_02",
+    "name": "Potted Plant 02",
+    "type": "model",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "url": "https://polyhaven.com/a/potted_plant_02"
+  },
+  {
+    "id": "ClassicConsole_01",
+    "name": "Classic Console 01",
+    "type": "model",
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "url": "https://polyhaven.com/a/ClassicConsole_01"
+  }
+]
